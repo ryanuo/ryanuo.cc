@@ -373,13 +373,6 @@ declare module 'vue-router/auto-routes' {
       Record<never, never>,
       | never
     >,
-    '/en/projects/': RouteRecordInfo<
-      '/en/projects/',
-      '/en/projects',
-      Record<never, never>,
-      Record<never, never>,
-      | never
-    >,
     '/interview/': RouteRecordInfo<
       '/interview/',
       '/interview',
@@ -1117,12 +1110,6 @@ declare module 'vue-router/auto-routes' {
     'pages/en/posts/zsh-windows.md': {
       routes:
         | '/en/posts/zsh-windows'
-      views:
-        | never
-    }
-    'pages/en/projects/index.md': {
-      routes:
-        | '/en/projects/'
       views:
         | never
     }
