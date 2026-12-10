@@ -65,27 +65,6 @@ declare module 'vue-router/auto-routes' {
       Record<never, never>,
       | never
     >,
-    '/en/navs/': RouteRecordInfo<
-      '/en/navs/',
-      '/en/navs',
-      Record<never, never>,
-      Record<never, never>,
-      | never
-    >,
-    '/en/navs/libraries': RouteRecordInfo<
-      '/en/navs/libraries',
-      '/en/navs/libraries',
-      Record<never, never>,
-      Record<never, never>,
-      | never
-    >,
-    '/en/navs/tools': RouteRecordInfo<
-      '/en/navs/tools',
-      '/en/navs/tools',
-      Record<never, never>,
-      Record<never, never>,
-      | never
-    >,
     '/en/posts/': RouteRecordInfo<
       '/en/posts/',
       '/en/posts',
@@ -376,27 +355,6 @@ declare module 'vue-router/auto-routes' {
     '/interview/': RouteRecordInfo<
       '/interview/',
       '/interview',
-      Record<never, never>,
-      Record<never, never>,
-      | never
-    >,
-    '/navs/': RouteRecordInfo<
-      '/navs/',
-      '/navs',
-      Record<never, never>,
-      Record<never, never>,
-      | never
-    >,
-    '/navs/libraries': RouteRecordInfo<
-      '/navs/libraries',
-      '/navs/libraries',
-      Record<never, never>,
-      Record<never, never>,
-      | never
-    >,
-    '/navs/tools': RouteRecordInfo<
-      '/navs/tools',
-      '/navs/tools',
       Record<never, never>,
       Record<never, never>,
       | never
@@ -849,24 +807,6 @@ declare module 'vue-router/auto-routes' {
       views:
         | never
     }
-    'pages/en/navs/index.md': {
-      routes:
-        | '/en/navs/'
-      views:
-        | never
-    }
-    'pages/en/navs/libraries.md': {
-      routes:
-        | '/en/navs/libraries'
-      views:
-        | never
-    }
-    'pages/en/navs/tools.md': {
-      routes:
-        | '/en/navs/tools'
-      views:
-        | never
-    }
     'pages/en/posts/index.md': {
       routes:
         | '/en/posts/'
@@ -1116,24 +1056,6 @@ declare module 'vue-router/auto-routes' {
     'pages/zh/interview/index.md': {
       routes:
         | '/interview/'
-      views:
-        | never
-    }
-    'pages/zh/navs/index.md': {
-      routes:
-        | '/navs/'
-      views:
-        | never
-    }
-    'pages/zh/navs/libraries.md': {
-      routes:
-        | '/navs/libraries'
-      views:
-        | never
-    }
-    'pages/zh/navs/tools.md': {
-      routes:
-        | '/navs/tools'
       views:
         | never
     }

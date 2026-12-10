@@ -14,8 +14,6 @@ if response.status_code == 200:
         item_map = {"url": url, "tags": ["zh-CN"]}
         if "/en/" in url:
             item_map["tags"] = ["en-US"]
-        if "/navs" in url:
-            item_map["selectors_key"] = "navs"
         urls.append(item_map)
 
     data = {
@@ -31,12 +29,6 @@ if response.status_code == 200:
                 "lvl4": "#app article .prose h5",
                 "lvl5": "#app article .prose h6",
                 "text": "#app article .prose",
-            },
-            "navs": {
-                "lvl0": "article h4",
-                "lvl2": "article a div[data-name]",
-                "lvl3": "article li a .line-clamp-1",
-                "content": "article li .text-e",
             },
         },
     }

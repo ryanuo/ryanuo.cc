@@ -37,10 +37,6 @@ const buttonClass = computed(() => {
     <nav class="nav">
       <div class="spacer" />
       <div class="right" print:op0>
-        <RouterLink :to="`${aliaRoute}/navs`" :title="$t('nav.navs', 'Navs')">
-          <span class="lt-md:hidden">{{ $t("nav.navs", "Navs") }}</span>
-          <div i-material-symbols-bottom-navigation-outline class="md:hidden" />
-        </RouterLink>
         <RouterLink :to="`${aliaRoute}/posts`" :title="$t('nav.Blog', 'Blog')">
           <span class="lt-md:hidden">{{ $t("nav.Blog", "Blog") }}</span>
           <div i-ri-article-line class="md:hidden" />

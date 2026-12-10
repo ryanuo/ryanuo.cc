@@ -1,4 +1,26 @@
 {
+  "redirects": [
+    {
+      "source": "/navs",
+      "destination": "https://oubuild.github.io/navs/",
+      "permanent": true
+    },
+    {
+      "source": "/navs/:path*",
+      "destination": "https://oubuild.github.io/navs/",
+      "permanent": true
+    },
+    {
+      "source": "/en/navs",
+      "destination": "https://oubuild.github.io/navs/",
+      "permanent": true
+    },
+    {
+      "source": "/en/navs/:path*",
+      "destination": "https://oubuild.github.io/navs/",
+      "permanent": true
+    }
+  ],
   "rewrites": [
     {
       "source": "/(.*)",

@@ -12,7 +12,7 @@ const postSchema = fromInterface('typings/global.d.ts', 'FrontmatterPostType', {
   },
 })
 
-// 页面（index / navs / demos）复用同一份字段表，只放宽这两个必填项
+// 页面（index / demos）复用同一份字段表，只放宽这两个必填项
 const pageSchema = {
   ...postSchema,
   date: 'date',
