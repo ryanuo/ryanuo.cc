@@ -6,26 +6,26 @@ command = "pnpm run build"
 NODE_VERSION = "20"
 NODE_OPTIONS = "--max_old_space_size=4096"
 
-# 导航页已独立成站（Oubuild/navs），老地址做 301 保留收录权重。
+# 导航页已独立成站（navs.ryanuo.cc），老地址做 301 保留收录权重。
 # 规则要放在下面那条 SPA 兜底之前，Netlify 按顺序匹配第一条命中的规则。
 [[redirects]]
 from = "/navs"
-to = "https://oubuild.github.io/navs/"
+to = "https://navs.ryanuo.cc/"
 status = 301
 
 [[redirects]]
 from = "/navs/*"
-to = "https://oubuild.github.io/navs/"
+to = "https://navs.ryanuo.cc/"
 status = 301
 
 [[redirects]]
 from = "/en/navs"
-to = "https://oubuild.github.io/navs/"
+to = "https://navs.ryanuo.cc/"
 status = 301
 
 [[redirects]]
 from = "/en/navs/*"
-to = "https://oubuild.github.io/navs/"
+to = "https://navs.ryanuo.cc/"
 status = 301
 
 [[redirects]]

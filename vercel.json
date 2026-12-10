@@ -2,22 +2,22 @@
   "redirects": [
     {
       "source": "/navs",
-      "destination": "https://oubuild.github.io/navs/",
+      "destination": "https://navs.ryanuo.cc/",
       "permanent": true
     },
     {
       "source": "/navs/:path*",
-      "destination": "https://oubuild.github.io/navs/",
+      "destination": "https://navs.ryanuo.cc/",
       "permanent": true
     },
     {
       "source": "/en/navs",
-      "destination": "https://oubuild.github.io/navs/",
+      "destination": "https://navs.ryanuo.cc/",
       "permanent": true
     },
     {
       "source": "/en/navs/:path*",
-      "destination": "https://oubuild.github.io/navs/",
+      "destination": "https://navs.ryanuo.cc/",
       "permanent": true
     }
   ],

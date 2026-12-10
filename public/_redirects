@@ -1,0 +1,12 @@
+# 导航页已拆为独立站 https://navs.ryanuo.cc/ ，旧地址 301 过去把收录权重传过去。
+# 顺序有讲究：Cloudflare 按从上到下第一条命中的规则生效，所以具体路径在前，通配兜底在后。
+
+/navs/libraries      https://navs.ryanuo.cc/library   301
+/navs/tools          https://navs.ryanuo.cc/tools     301
+/en/navs/libraries   https://navs.ryanuo.cc/library   301
+/en/navs/tools       https://navs.ryanuo.cc/tools     301
+
+/navs       https://navs.ryanuo.cc/   301
+/navs/*     https://navs.ryanuo.cc/   301
+/en/navs    https://navs.ryanuo.cc/   301
+/en/navs/*  https://navs.ryanuo.cc/   301
