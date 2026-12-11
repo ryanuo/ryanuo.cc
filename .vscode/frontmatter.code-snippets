@@ -99,19 +99,7 @@
       "  fontFamily: '${1:Bonheur Royale}'",
       "  opacity: ${2:0.65}"
     ],
-    "description": "object。仅首页/导航页使用"
-  },
-
-  "projects — 项目分组（object）": {
-    "scope": "markdown",
-    "prefix": ["projects", "fm-projects"],
-    "body": [
-      "projects:",
-      "  ${1:分组名}:",
-      "    - name: ${2:项目名}",
-      "      link: ${3:https://example.com}"
-    ],
-    "description": "object。分组名 → { name, link }[]，仅 navs/*.md 使用"
+    "description": "object。仅首页使用"
   },
 
   "keywords — SEO 关键词（string）": {

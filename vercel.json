@@ -25,6 +25,422 @@
     {
       "source": "/(.*)",
       "destination": "/index.html"
+    },
+    {
+      "source": "/demos",
+      "destination": "/demos.html"
+    },
+    {
+      "source": "/en/demos",
+      "destination": "/en/demos.html"
+    },
+    {
+      "source": "/en/interview",
+      "destination": "/en/interview.html"
+    },
+    {
+      "source": "/en/posts/2021",
+      "destination": "/en/posts/2021.html"
+    },
+    {
+      "source": "/en/posts/ai-dev-thoughts",
+      "destination": "/en/posts/ai-dev-thoughts.html"
+    },
+    {
+      "source": "/en/posts/ai-text",
+      "destination": "/en/posts/ai-text.html"
+    },
+    {
+      "source": "/en/posts/algolia",
+      "destination": "/en/posts/algolia.html"
+    },
+    {
+      "source": "/en/posts/aug",
+      "destination": "/en/posts/aug.html"
+    },
+    {
+      "source": "/en/posts/big-screen",
+      "destination": "/en/posts/big-screen.html"
+    },
+    {
+      "source": "/en/posts/bs2022",
+      "destination": "/en/posts/bs2022.html"
+    },
+    {
+      "source": "/en/posts/buy-car",
+      "destination": "/en/posts/buy-car.html"
+    },
+    {
+      "source": "/en/posts/convolution",
+      "destination": "/en/posts/convolution.html"
+    },
+    {
+      "source": "/en/posts/debug_test",
+      "destination": "/en/posts/debug_test.html"
+    },
+    {
+      "source": "/en/posts/deepin",
+      "destination": "/en/posts/deepin.html"
+    },
+    {
+      "source": "/en/posts/docker",
+      "destination": "/en/posts/docker.html"
+    },
+    {
+      "source": "/en/posts/embedded",
+      "destination": "/en/posts/embedded.html"
+    },
+    {
+      "source": "/en/posts/es6",
+      "destination": "/en/posts/es6.html"
+    },
+    {
+      "source": "/en/posts/file-download",
+      "destination": "/en/posts/file-download.html"
+    },
+    {
+      "source": "/en/posts/forwardemail",
+      "destination": "/en/posts/forwardemail.html"
+    },
+    {
+      "source": "/en/posts/git-commit",
+      "destination": "/en/posts/git-commit.html"
+    },
+    {
+      "source": "/en/posts/git",
+      "destination": "/en/posts/git.html"
+    },
+    {
+      "source": "/en/posts/gpt",
+      "destination": "/en/posts/gpt.html"
+    },
+    {
+      "source": "/en/posts/grill-me-vs-superpowers",
+      "destination": "/en/posts/grill-me-vs-superpowers.html"
+    },
+    {
+      "source": "/en/posts/java",
+      "destination": "/en/posts/java.html"
+    },
+    {
+      "source": "/en/posts/js-re",
+      "destination": "/en/posts/js-re.html"
+    },
+    {
+      "source": "/en/posts/mcp",
+      "destination": "/en/posts/mcp.html"
+    },
+    {
+      "source": "/en/posts/md-it-diagarm",
+      "destination": "/en/posts/md-it-diagarm.html"
+    },
+    {
+      "source": "/en/posts/mermaid",
+      "destination": "/en/posts/mermaid.html"
+    },
+    {
+      "source": "/en/posts/npm-cdn",
+      "destination": "/en/posts/npm-cdn.html"
+    },
+    {
+      "source": "/en/posts/ollama",
+      "destination": "/en/posts/ollama.html"
+    },
+    {
+      "source": "/en/posts/pinia",
+      "destination": "/en/posts/pinia.html"
+    },
+    {
+      "source": "/en/posts/pnpm-pkg",
+      "destination": "/en/posts/pnpm-pkg.html"
+    },
+    {
+      "source": "/en/posts/pytorch",
+      "destination": "/en/posts/pytorch.html"
+    },
+    {
+      "source": "/en/posts/re-soup",
+      "destination": "/en/posts/re-soup.html"
+    },
+    {
+      "source": "/en/posts/rewrite-blazeb2",
+      "destination": "/en/posts/rewrite-blazeb2.html"
+    },
+    {
+      "source": "/en/posts/sass",
+      "destination": "/en/posts/sass.html"
+    },
+    {
+      "source": "/en/posts/swiper",
+      "destination": "/en/posts/swiper.html"
+    },
+    {
+      "source": "/en/posts/tkinter",
+      "destination": "/en/posts/tkinter.html"
+    },
+    {
+      "source": "/en/posts/tmpl-cli",
+      "destination": "/en/posts/tmpl-cli.html"
+    },
+    {
+      "source": "/en/posts/train",
+      "destination": "/en/posts/train.html"
+    },
+    {
+      "source": "/en/posts/vscode",
+      "destination": "/en/posts/vscode.html"
+    },
+    {
+      "source": "/en/posts/yunshu-uninstall",
+      "destination": "/en/posts/yunshu-uninstall.html"
+    },
+    {
+      "source": "/en/posts/zsh-windows",
+      "destination": "/en/posts/zsh-windows.html"
+    },
+    {
+      "source": "/en/posts",
+      "destination": "/en/posts.html"
+    },
+    {
+      "source": "/en",
+      "destination": "/en.html"
+    },
+    {
+      "source": "/index",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/interview",
+      "destination": "/interview.html"
+    },
+    {
+      "source": "/posts/2021",
+      "destination": "/posts/2021.html"
+    },
+    {
+      "source": "/posts/5132",
+      "destination": "/posts/5132.html"
+    },
+    {
+      "source": "/posts/ai-dev-thoughts",
+      "destination": "/posts/ai-dev-thoughts.html"
+    },
+    {
+      "source": "/posts/ai-text",
+      "destination": "/posts/ai-text.html"
+    },
+    {
+      "source": "/posts/algolia",
+      "destination": "/posts/algolia.html"
+    },
+    {
+      "source": "/posts/aug",
+      "destination": "/posts/aug.html"
+    },
+    {
+      "source": "/posts/big-screen",
+      "destination": "/posts/big-screen.html"
+    },
+    {
+      "source": "/posts/bitwise",
+      "destination": "/posts/bitwise.html"
+    },
+    {
+      "source": "/posts/bs2022",
+      "destination": "/posts/bs2022.html"
+    },
+    {
+      "source": "/posts/buy-car",
+      "destination": "/posts/buy-car.html"
+    },
+    {
+      "source": "/posts/c",
+      "destination": "/posts/c.html"
+    },
+    {
+      "source": "/posts/convolution",
+      "destination": "/posts/convolution.html"
+    },
+    {
+      "source": "/posts/cplusplus",
+      "destination": "/posts/cplusplus.html"
+    },
+    {
+      "source": "/posts/data_struct",
+      "destination": "/posts/data_struct.html"
+    },
+    {
+      "source": "/posts/database",
+      "destination": "/posts/database.html"
+    },
+    {
+      "source": "/posts/debug_test",
+      "destination": "/posts/debug_test.html"
+    },
+    {
+      "source": "/posts/deepin",
+      "destination": "/posts/deepin.html"
+    },
+    {
+      "source": "/posts/diamond-inheritance",
+      "destination": "/posts/diamond-inheritance.html"
+    },
+    {
+      "source": "/posts/docker",
+      "destination": "/posts/docker.html"
+    },
+    {
+      "source": "/posts/embd_used_soft",
+      "destination": "/posts/embd_used_soft.html"
+    },
+    {
+      "source": "/posts/embedded",
+      "destination": "/posts/embedded.html"
+    },
+    {
+      "source": "/posts/es6",
+      "destination": "/posts/es6.html"
+    },
+    {
+      "source": "/posts/file-download",
+      "destination": "/posts/file-download.html"
+    },
+    {
+      "source": "/posts/fileio",
+      "destination": "/posts/fileio.html"
+    },
+    {
+      "source": "/posts/forwardemail",
+      "destination": "/posts/forwardemail.html"
+    },
+    {
+      "source": "/posts/git-commit",
+      "destination": "/posts/git-commit.html"
+    },
+    {
+      "source": "/posts/git",
+      "destination": "/posts/git.html"
+    },
+    {
+      "source": "/posts/gpt",
+      "destination": "/posts/gpt.html"
+    },
+    {
+      "source": "/posts/grill-me-vs-superpowers",
+      "destination": "/posts/grill-me-vs-superpowers.html"
+    },
+    {
+      "source": "/posts/ipc",
+      "destination": "/posts/ipc.html"
+    },
+    {
+      "source": "/posts/java",
+      "destination": "/posts/java.html"
+    },
+    {
+      "source": "/posts/js-re",
+      "destination": "/posts/js-re.html"
+    },
+    {
+      "source": "/posts/linux",
+      "destination": "/posts/linux.html"
+    },
+    {
+      "source": "/posts/mac_emd",
+      "destination": "/posts/mac_emd.html"
+    },
+    {
+      "source": "/posts/makefile",
+      "destination": "/posts/makefile.html"
+    },
+    {
+      "source": "/posts/mcp",
+      "destination": "/posts/mcp.html"
+    },
+    {
+      "source": "/posts/md-it-diagarm",
+      "destination": "/posts/md-it-diagarm.html"
+    },
+    {
+      "source": "/posts/mermaid",
+      "destination": "/posts/mermaid.html"
+    },
+    {
+      "source": "/posts/npm-cdn",
+      "destination": "/posts/npm-cdn.html"
+    },
+    {
+      "source": "/posts/ollama",
+      "destination": "/posts/ollama.html"
+    },
+    {
+      "source": "/posts/pinia",
+      "destination": "/posts/pinia.html"
+    },
+    {
+      "source": "/posts/pnpm-pkg",
+      "destination": "/posts/pnpm-pkg.html"
+    },
+    {
+      "source": "/posts/pointer",
+      "destination": "/posts/pointer.html"
+    },
+    {
+      "source": "/posts/pthread",
+      "destination": "/posts/pthread.html"
+    },
+    {
+      "source": "/posts/pytorch",
+      "destination": "/posts/pytorch.html"
+    },
+    {
+      "source": "/posts/re-soup",
+      "destination": "/posts/re-soup.html"
+    },
+    {
+      "source": "/posts/rewrite-blazeb2",
+      "destination": "/posts/rewrite-blazeb2.html"
+    },
+    {
+      "source": "/posts/sass",
+      "destination": "/posts/sass.html"
+    },
+    {
+      "source": "/posts/swiper",
+      "destination": "/posts/swiper.html"
+    },
+    {
+      "source": "/posts/tkinter",
+      "destination": "/posts/tkinter.html"
+    },
+    {
+      "source": "/posts/tmpl-cli",
+      "destination": "/posts/tmpl-cli.html"
+    },
+    {
+      "source": "/posts/train",
+      "destination": "/posts/train.html"
+    },
+    {
+      "source": "/posts/vscode",
+      "destination": "/posts/vscode.html"
+    },
+    {
+      "source": "/posts/vtable",
+      "destination": "/posts/vtable.html"
+    },
+    {
+      "source": "/posts/yunsuh-uninstall",
+      "destination": "/posts/yunsuh-uninstall.html"
+    },
+    {
+      "source": "/posts/zsh-windows",
+      "destination": "/posts/zsh-windows.html"
+    },
+    {
+      "source": "/posts",
+      "destination": "/posts.html"
     }
   ]
 }

@@ -10,6 +10,8 @@ const __dirname = path.dirname(__filename)
 
 const rootPath = path.resolve(__dirname, '../') // 获取根目录的绝对路径
 const distPath = path.join(rootPath, 'dist') // 'dist'目录的路径
+const configPath = path.join(rootPath, 'vercel.json')
+const redirects = JSON.parse(fs.readFileSync(configPath, 'utf8')).redirects ?? []
 const rewrites: { source: string, destination: string }[] = [
   { source: '/(.*)', destination: '/index.html' },
 ] // 存储重写规则的数组
@@ -42,11 +44,12 @@ function generateVercelConfig() {
   readHtmlFiles(distPath) // 首先读取所有HTML文件
 
   const config = {
+    redirects,
     rewrites,
   }
 
   fs.writeFileSync(
-    path.join(rootPath, './vercel.json'),
+    configPath,
     JSON.stringify(config, null, 2),
   )
   console.log('vercel.json has been generated successfully.')
