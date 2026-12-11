@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-10-24T06:20:35.476Z",
+  "generatedAt": "2026-12-11T08:09:00.049Z",
   "profile": {
     "name": "oubuild",
     "title": {
@@ -589,6 +589,34 @@
       "source": "https://github.com/oubuild/html-tools",
       "github": "https://github.com/oubuild/html-tools",
       "readme": "https://github.com/oubuild/html-tools#readme"
+    },
+    {
+      "id": "navs",
+      "name": {
+        "zh": "RYANUO 导航",
+        "en": "RYANUO Navs"
+      },
+      "repo": "oubuild/navs",
+      "type": "self",
+      "status": "active",
+      "demo": "https://navs.ryanuo.cc/",
+      "description": {
+        "zh": "个人技术导航站，按常用开发网站、工具、框架等分组收录并支持搜索，持续更新中。",
+        "en": "A personal developer navigation site grouping common dev sites, tools, and frameworks, with search and continuous updates."
+      },
+      "tags": [
+        "Vue",
+        "Vite",
+        "Navigation"
+      ],
+      "year": 2026,
+      "featured": false,
+      "hidden": false,
+      "image": "https://navs.ryanuo.cc/og-image.png",
+      "video": null,
+      "source": "https://github.com/oubuild/navs",
+      "github": "https://github.com/oubuild/navs",
+      "readme": "https://github.com/oubuild/navs#readme"
     },
     {
       "id": "draw",
