@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-11T08:09:00.049Z",
+  "generatedAt": "2026-12-13T04:50:32.842Z",
   "profile": {
     "name": "oubuild",
     "title": {
@@ -9,6 +9,35 @@
     }
   },
   "projects": [
+    {
+      "id": "navs",
+      "name": {
+        "zh": "RYANUO 导航",
+        "en": "RYANUO Navs"
+      },
+      "repo": "oubuild/navs",
+      "type": "self",
+      "status": "active",
+      "demo": "https://navs.ryanuo.cc/",
+      "description": {
+        "zh": "个人技术导航站，按常用开发网站、工具、框架等分组收录并支持搜索，持续更新中。",
+        "en": "A personal developer navigation site grouping common dev sites, tools, and frameworks, with search and continuous updates."
+      },
+      "tags": [
+        "Vue",
+        "Vite",
+        "Navigation"
+      ],
+      "year": 2026,
+      "updated": "2026-12",
+      "featured": false,
+      "hidden": false,
+      "image": "https://navs.ryanuo.cc/og-image.png",
+      "video": null,
+      "source": "https://github.com/oubuild/navs",
+      "github": "https://github.com/oubuild/navs",
+      "readme": "https://github.com/oubuild/navs#readme"
+    },
     {
       "id": "shutter",
       "name": {
@@ -29,6 +58,7 @@
         "Screenshot"
       ],
       "year": 2026,
+      "updated": "2026-11",
       "featured": true,
       "hidden": false,
       "image": "https://oubuild.github.io/Shutter/assets/hero-ai.webp",
@@ -57,6 +87,7 @@
         "Vue"
       ],
       "year": 2026,
+      "updated": "2026-10",
       "featured": true,
       "hidden": false,
       "image": "/demos/pinatlas.png",
@@ -85,6 +116,7 @@
         "Embedded"
       ],
       "year": 2026,
+      "updated": "2026-10",
       "featured": true,
       "hidden": false,
       "image": "https://embedkit.ryanuo.cc/zh/opengraph-image?3fdb8b3196781ca5",
@@ -113,6 +145,7 @@
         "LVGL"
       ],
       "year": 2026,
+      "updated": "2026-10",
       "featured": true,
       "hidden": false,
       "image": "/demos/industrial-edge-gateway.png",
@@ -124,8 +157,8 @@
     {
       "id": "iotsystem",
       "name": {
-        "zh": "E2 IoT 设备管理平台",
-        "en": "E2 IoT Platform"
+        "zh": "IoT 设备管理平台",
+        "en": "IoT Platform"
       },
       "repo": "Lab0x-Embedded/iotsystem",
       "type": "self",
@@ -141,6 +174,7 @@
         "MQTT"
       ],
       "year": 2026,
+      "updated": "2026-10",
       "featured": true,
       "hidden": false,
       "image": "/demos/iotsystem.png",
@@ -169,6 +203,7 @@
         "TypeScript"
       ],
       "year": 2026,
+      "updated": "2026-09",
       "featured": false,
       "hidden": false,
       "image": "/demos/radix-converter.png",
@@ -197,6 +232,7 @@
         "CLI"
       ],
       "year": 2026,
+      "updated": "2026-08",
       "featured": true,
       "hidden": false,
       "image": "/demos/skills-manager.png",
@@ -225,6 +261,7 @@
         "UI"
       ],
       "year": 2026,
+      "updated": "2026-11",
       "featured": true,
       "hidden": false,
       "image": "/demos/qtshadcn.png",
@@ -252,6 +289,7 @@
         "C++"
       ],
       "year": 2023,
+      "updated": "2026-08",
       "featured": false,
       "hidden": false,
       "image": "/demos/cpp-docs.png",
@@ -280,6 +318,7 @@
         "Resume"
       ],
       "year": 2025,
+      "updated": "2026-11",
       "featured": true,
       "hidden": false,
       "image": "/demos/resume-editor.png",
@@ -308,6 +347,7 @@
         "B2"
       ],
       "year": 2025,
+      "updated": "2026-12",
       "featured": false,
       "hidden": false,
       "image": "/demos/blazeb2-next.png",
@@ -335,6 +375,7 @@
         "Vue"
       ],
       "year": 2024,
+      "updated": "2026-09",
       "featured": false,
       "hidden": false,
       "image": "/demos/own-cover.png",
@@ -363,6 +404,7 @@
         "UnoCSS"
       ],
       "year": 2025,
+      "updated": "2026-11",
       "featured": false,
       "hidden": false,
       "image": "/demos/what-to-eat.png",
@@ -391,6 +433,7 @@
         "UnoCSS"
       ],
       "year": 2025,
+      "updated": "2025-09",
       "featured": false,
       "hidden": false,
       "image": "/demos/mts.png",
@@ -417,6 +460,7 @@
         "Nuxt"
       ],
       "year": 2025,
+      "updated": "2026-12",
       "featured": false,
       "hidden": false,
       "image": "/demos/status.png",
@@ -445,6 +489,7 @@
         "Vue3"
       ],
       "year": 2025,
+      "updated": "2026-11",
       "featured": false,
       "hidden": false,
       "image": "/demos/n-tab.png",
@@ -473,6 +518,7 @@
         "UnoCSS"
       ],
       "year": 2024,
+      "updated": "2026-12",
       "featured": false,
       "hidden": false,
       "image": "/demos/ryanuo-cc.png",
@@ -501,6 +547,7 @@
         "AI"
       ],
       "year": 2026,
+      "updated": "2026-12",
       "featured": false,
       "hidden": false,
       "image": null,
@@ -528,6 +575,7 @@
         "AI"
       ],
       "year": 2026,
+      "updated": "2026-08",
       "featured": false,
       "hidden": false,
       "image": "/demos/cpp-quiz.png",
@@ -555,6 +603,7 @@
         "Vue"
       ],
       "year": 2025,
+      "updated": "2026-09",
       "featured": false,
       "hidden": false,
       "image": "/demos/md.png",
@@ -582,6 +631,7 @@
         "Tools"
       ],
       "year": 2025,
+      "updated": "2026-08",
       "featured": false,
       "hidden": false,
       "image": "/demos/html-tools.png",
@@ -589,34 +639,6 @@
       "source": "https://github.com/oubuild/html-tools",
       "github": "https://github.com/oubuild/html-tools",
       "readme": "https://github.com/oubuild/html-tools#readme"
-    },
-    {
-      "id": "navs",
-      "name": {
-        "zh": "RYANUO 导航",
-        "en": "RYANUO Navs"
-      },
-      "repo": "oubuild/navs",
-      "type": "self",
-      "status": "active",
-      "demo": "https://navs.ryanuo.cc/",
-      "description": {
-        "zh": "个人技术导航站，按常用开发网站、工具、框架等分组收录并支持搜索，持续更新中。",
-        "en": "A personal developer navigation site grouping common dev sites, tools, and frameworks, with search and continuous updates."
-      },
-      "tags": [
-        "Vue",
-        "Vite",
-        "Navigation"
-      ],
-      "year": 2026,
-      "featured": false,
-      "hidden": false,
-      "image": "https://navs.ryanuo.cc/og-image.png",
-      "video": null,
-      "source": "https://github.com/oubuild/navs",
-      "github": "https://github.com/oubuild/navs",
-      "readme": "https://github.com/oubuild/navs#readme"
     },
     {
       "id": "draw",
@@ -638,6 +660,7 @@
         "Draw.io"
       ],
       "year": 2025,
+      "updated": "2026-12",
       "featured": true,
       "hidden": false,
       "image": "/demos/draw.png",
