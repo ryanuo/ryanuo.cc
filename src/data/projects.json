@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-13T04:50:32.842Z",
+  "generatedAt": "2026-12-13T04:53:48.802Z",
   "profile": {
     "name": "oubuild",
     "title": {
@@ -29,7 +29,8 @@
         "Navigation"
       ],
       "year": 2026,
-      "updated": "2026-12",
+      "updated": "2026-12-11",
+      "commit": "69927d1cd230eaa53bd43ecd80f6656f2d9986dd",
       "featured": false,
       "hidden": false,
       "image": "https://navs.ryanuo.cc/og-image.png",
@@ -58,7 +59,8 @@
         "Screenshot"
       ],
       "year": 2026,
-      "updated": "2026-11",
+      "updated": "2026-11-19",
+      "commit": "a8f5068fe46b80d59394cf86481e11375e089283",
       "featured": true,
       "hidden": false,
       "image": "https://oubuild.github.io/Shutter/assets/hero-ai.webp",
@@ -87,7 +89,8 @@
         "Vue"
       ],
       "year": 2026,
-      "updated": "2026-10",
+      "updated": "2026-10-24",
+      "commit": "81368e24e3016430464e216c915d73cf91147b5a",
       "featured": true,
       "hidden": false,
       "image": "/demos/pinatlas.png",
@@ -116,7 +119,8 @@
         "Embedded"
       ],
       "year": 2026,
-      "updated": "2026-10",
+      "updated": "2026-10-17",
+      "commit": "3852fcee369fa85485fcc248d3b7e5a9dfb935a0",
       "featured": true,
       "hidden": false,
       "image": "https://embedkit.ryanuo.cc/zh/opengraph-image?3fdb8b3196781ca5",
@@ -145,7 +149,8 @@
         "LVGL"
       ],
       "year": 2026,
-      "updated": "2026-10",
+      "updated": "2026-10-29",
+      "commit": "7200b7a3142a236e26dfae54b569fd38be25f535",
       "featured": true,
       "hidden": false,
       "image": "/demos/industrial-edge-gateway.png",
@@ -174,7 +179,8 @@
         "MQTT"
       ],
       "year": 2026,
-      "updated": "2026-10",
+      "updated": "2026-10-06",
+      "commit": "d93d995fca4e8c859ae1c4dbc39a9d71cb1f4a16",
       "featured": true,
       "hidden": false,
       "image": "/demos/iotsystem.png",
@@ -203,7 +209,8 @@
         "TypeScript"
       ],
       "year": 2026,
-      "updated": "2026-09",
+      "updated": "2026-09-15",
+      "commit": "fab7515a09263fb821f204eb214d53a38d342328",
       "featured": false,
       "hidden": false,
       "image": "/demos/radix-converter.png",
@@ -232,7 +239,8 @@
         "CLI"
       ],
       "year": 2026,
-      "updated": "2026-08",
+      "updated": "2026-08-27",
+      "commit": "c499cca0403d4c76747c9d40b3df49d2a6650837",
       "featured": true,
       "hidden": false,
       "image": "/demos/skills-manager.png",
@@ -261,7 +269,8 @@
         "UI"
       ],
       "year": 2026,
-      "updated": "2026-11",
+      "updated": "2026-11-20",
+      "commit": "b99bf2f36223538d4a820d35d8ca90a68300b181",
       "featured": true,
       "hidden": false,
       "image": "/demos/qtshadcn.png",
@@ -289,7 +298,8 @@
         "C++"
       ],
       "year": 2023,
-      "updated": "2026-08",
+      "updated": "2026-08-24",
+      "commit": "5de8e77827115058b82a23eb045fa86ed7fc1bea",
       "featured": false,
       "hidden": false,
       "image": "/demos/cpp-docs.png",
@@ -318,7 +328,8 @@
         "Resume"
       ],
       "year": 2025,
-      "updated": "2026-11",
+      "updated": "2026-11-02",
+      "commit": "37f6835b05c8c01276dfd23e337af40b0fab7270",
       "featured": true,
       "hidden": false,
       "image": "/demos/resume-editor.png",
@@ -347,7 +358,8 @@
         "B2"
       ],
       "year": 2025,
-      "updated": "2026-12",
+      "updated": "2026-12-06",
+      "commit": "9be83a83f3285f3154b65ecbcc53455b862ca730",
       "featured": false,
       "hidden": false,
       "image": "/demos/blazeb2-next.png",
@@ -375,7 +387,8 @@
         "Vue"
       ],
       "year": 2024,
-      "updated": "2026-09",
+      "updated": "2026-09-01",
+      "commit": "229811dc2c57eb31e85e008e8152e7127b2ba9da",
       "featured": false,
       "hidden": false,
       "image": "/demos/own-cover.png",
@@ -404,7 +417,8 @@
         "UnoCSS"
       ],
       "year": 2025,
-      "updated": "2026-11",
+      "updated": "2026-11-23",
+      "commit": "9242b17ea222d2e4924f4abc9b41fbad84ec20de",
       "featured": false,
       "hidden": false,
       "image": "/demos/what-to-eat.png",
@@ -433,7 +447,8 @@
         "UnoCSS"
       ],
       "year": 2025,
-      "updated": "2025-09",
+      "updated": "2025-09-01",
+      "commit": "04c418c9845230a71cba98a7d3075722defc5e4b",
       "featured": false,
       "hidden": false,
       "image": "/demos/mts.png",
@@ -460,7 +475,8 @@
         "Nuxt"
       ],
       "year": 2025,
-      "updated": "2026-12",
+      "updated": "2026-12-11",
+      "commit": "5bc3d64957b331b6f203cd4f4332809a726f7915",
       "featured": false,
       "hidden": false,
       "image": "/demos/status.png",
@@ -489,7 +505,8 @@
         "Vue3"
       ],
       "year": 2025,
-      "updated": "2026-11",
+      "updated": "2026-11-17",
+      "commit": "2128449bf699e0bc4309682b87515be4c4e14441",
       "featured": false,
       "hidden": false,
       "image": "/demos/n-tab.png",
@@ -518,7 +535,8 @@
         "UnoCSS"
       ],
       "year": 2024,
-      "updated": "2026-12",
+      "updated": "2026-12-13",
+      "commit": "fce9059905e59cda5865157dcc3d890b5cbc8002",
       "featured": false,
       "hidden": false,
       "image": "/demos/ryanuo-cc.png",
@@ -547,7 +565,8 @@
         "AI"
       ],
       "year": 2026,
-      "updated": "2026-12",
+      "updated": "2026-12-11",
+      "commit": "0672045f551cae13b4cdd675c0054318e0a2c34a",
       "featured": false,
       "hidden": false,
       "image": null,
@@ -575,7 +594,8 @@
         "AI"
       ],
       "year": 2026,
-      "updated": "2026-08",
+      "updated": "2026-12-13",
+      "commit": "04be1ca01d1677a32b2ad2837a72ac83eb1078a1",
       "featured": false,
       "hidden": false,
       "image": "/demos/cpp-quiz.png",
@@ -603,7 +623,8 @@
         "Vue"
       ],
       "year": 2025,
-      "updated": "2026-09",
+      "updated": "2026-09-26",
+      "commit": "9f1220ff8921c9322cd3ff7b731f00149fde3602",
       "featured": false,
       "hidden": false,
       "image": "/demos/md.png",
@@ -631,7 +652,8 @@
         "Tools"
       ],
       "year": 2025,
-      "updated": "2026-08",
+      "updated": "2026-08-12",
+      "commit": "23969439d315d64b569aa8d3d669ed49e3e50152",
       "featured": false,
       "hidden": false,
       "image": "/demos/html-tools.png",
@@ -660,7 +682,8 @@
         "Draw.io"
       ],
       "year": 2025,
-      "updated": "2026-12",
+      "updated": "2026-12-11",
+      "commit": "de622acf32337e7310ad6c5503300d78efd125f1",
       "featured": true,
       "hidden": false,
       "image": "/demos/draw.png",
